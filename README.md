@@ -41,7 +41,7 @@ Online Shoppers Purchasing Intention data (UCI Machine Learning Repository). Eac
 
 Python, pandas, NumPy, SciPy, Matplotlib, seaborn, scikit-learn, imbalanced-learn (SMOTE), XGBoost, joblib, tabulate, Jupyter / Google Colab.
 
-## Role 1: central configuration
+## Role 1: central configuration (Amir)
 
 `00_config.py` is the shared configuration entry point for the project. It is import-only and has no command-line input or output. It centralizes:
 
@@ -162,7 +162,8 @@ pip install numpy pandas scipy matplotlib seaborn scikit-learn imbalanced-learn 
 | Parsa | Exploratory data analysis and statistical tests |
 | Ali | EDA charts; final evaluation (Role 8) |
 | Nika | Preprocessing pipeline (Role 5) |
-| Arian | Project integration and organization; preprocessing and classical models (Role 6) |
+| Amir | Central configuration; project categorization, management and full project integration |
+| Arian | Preprocessing and classical models (Role 6) |
 | Arsam | Model training, custom neural network and model comparison (Role 7) |
 
 ## Limitations and future work
