@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+outputs/
+reports/
+project_outputs/
+*.zip
+
+.DS_Store
+Thumbs.db

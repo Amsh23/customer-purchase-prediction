@@ -6,6 +6,8 @@
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/Google%20Colab-ready-F9AB00?logo=googlecolab&logoColor=white)
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Amsh23/customer-purchase-prediction/blob/main/notebooks/final/Customer_Purchase_Prediction_FINAL.ipynb)
+
 A university team project that predicts whether an online shopping session will end in a purchase.
 
 ## Objectives
@@ -49,17 +51,17 @@ Python, pandas, NumPy, SciPy, Matplotlib, seaborn, scikit-learn, imbalanced-lear
 - Neural-network settings in `MODEL_CONFIG`.
 - The `project_path(filename)` helper for consistent file access.
 
-The current final notebook remains self-contained and unchanged. Future split project scripts should import `00_config.py` instead of duplicating these settings.
+The final notebook remains self-contained and unchanged. Future split project scripts should import `00_config.py` instead of duplicating these settings.
 
 The central module sets `EPOCHS = 100` for the split workflow. The existing notebook keeps its embedded 150-epoch setting, so the notebook itself is unchanged by Role 1.
 
-This repository contains the Role 1 deliverables only. The final notebook and dataset remain in the source project and are intentionally not duplicated here.
+This repository contains the complete project, organized by notebook purpose and team role. Role-specific dataset copies are preserved where the original role notebooks expect local inputs.
 
 ### Current run order
 
-1. Import `00_config.py` when using the split project scripts.
-2. Run `Customer_Purchase_Prediction_FINAL.ipynb` with **Runtime → Run all**.
-3. Upload the dataset when prompted if it is not already in `data/`.
+1. Import `00_config.py` when using split project scripts.
+2. Open the final notebook from the Colab badge above and choose **Runtime → Run all**.
+3. Upload `cleaned_customer_purchase_dataset.csv` when prompted if it is not already available in `data/`.
 
 ## Workflow
 
@@ -106,16 +108,42 @@ The figures were computed with the notebook's pipeline, parameter grids and fold
 ```
 .
 ├── 00_config.py
-└── README.md
+├── README.md
+├── .gitignore
+├── data/
+│   ├── cleaned_customer_purchase_dataset.csv
+│   ├── role6_arian/
+│   │   └── cleaned_customer_purchase_dataset.csv
+│   └── role8-Ali-Akhondi/
+│       └── cleaned_customer_purchase_dataset.csv
+├── notebooks/
+│   ├── final/
+│   │   └── Customer_Purchase_Prediction_FINAL.ipynb
+│   ├── master/
+│   │   └── Customer_Purchase_Prediction_MASTER.ipynb
+│   └── roles/
+│       ├── pouria/data_celaning_pouria.ipynb
+│       ├── parsa/EDA_parsa.ipynb
+│       ├── ali/EDA_charts_ali.ipynb
+│       ├── nika/role5-nika.ipynb
+│       ├── arian/role6.ipynb
+│       ├── arsam/role7-arsam.ipynb
+│       └── ali-akhondi/Role8_Ali.ipynb
+└── artifacts/
+    ├── role6_arian/
+    │   ├── *.pkl
+    │   └── *.csv
+    └── role8-Ali-Akhondi/
+        └── *.csv
 ```
 
 Running the notebook creates `reports/` (tables, findings, figures), `outputs/` (cleaned data, preprocessor, models) and `project_outputs.zip`.
 
 ## Run in Google Colab
 
-1. Open [Google Colab](https://colab.research.google.com/) and upload the notebook (**File → Upload notebook**).
+1. Click the **Open In Colab** badge above. It opens the final notebook directly from this GitHub repository.
 2. Choose **Runtime → Run all**.
-3. When prompted, upload `cleaned_customer_purchase_dataset.csv` or the raw `online_shoppers_intention.csv`.
+3. When prompted, upload `cleaned_customer_purchase_dataset.csv` from `data/`, or upload the raw `online_shoppers_intention.csv`.
 4. Download `project_outputs.zip` when the run finishes.
 
 The full grid search can take an hour or more. For a fast check, set `QUICK_RUN = True` in the setup section. Quick-run scores should not be reported.
@@ -134,7 +162,7 @@ pip install numpy pandas scipy matplotlib seaborn scikit-learn imbalanced-learn 
 | Parsa | Exploratory data analysis and statistical tests |
 | Ali | EDA charts; final evaluation (Role 8) |
 | Nika | Preprocessing pipeline (Role 5) |
-| Arian | Preprocessing and classical models (Role 6) |
+| Arian | Project integration and organization; preprocessing and classical models (Role 6) |
 | Arsam | Model training, custom neural network and model comparison (Role 7) |
 
 ## Limitations and future work
